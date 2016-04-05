@@ -27,9 +27,7 @@ void setup() {
 	rtos_run();
 }
 ```````````
-
 2. That is inside setupCli():
-
 ```````````
 static char _arguments[256];
 static String _args = String();
