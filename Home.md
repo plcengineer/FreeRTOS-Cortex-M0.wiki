@@ -9,6 +9,7 @@ Usage of realloc in class String():
 Do not operate resizing string actions, when running the scheduler. Please keep in mind, to call method reserve() of any String object in pre-threating context. Here is an code example:
 
 1. Have a look on setupCli(). It is called in the common setup() hook:
+
 '
 //The setup function is called once at startup of the sketch
 void setup() {
@@ -29,6 +30,7 @@ void setup() {
 '
 
 2. That is inside setupCli():
+
 `
 static char _arguments[256];
 static String _args = String();
