@@ -10,7 +10,7 @@ Do not operate resizing string actions, when running the scheduler. Please keep 
 
 1. Have a look on setupCli(). It is called in the common setup() hook:
 
-{
+```````````
 //The setup function is called once at startup of the sketch
 void setup() {
 	SerialUSB.begin(115200);
@@ -27,11 +27,11 @@ void setup() {
 
 	rtos_run();
 }
-}
+```````````
 
 2. That is inside setupCli():
 
-'
+
 static char _arguments[256];
 static String _args = String();
 static String _s = String();
@@ -40,7 +40,6 @@ void setupCli() {
 	_args.reserve(256);
 	_s.reserve(256);
 }
-'
+
 
 Now you can use the String objects _args and _s in regular way. But do not operate them under resizing conditions!
-
