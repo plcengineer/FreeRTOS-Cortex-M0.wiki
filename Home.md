@@ -30,15 +30,16 @@ void setup() {
 
 2. That is inside setupCli():
 
+````
+static char _arguments[256];
+static String _args = String();
+static String _s = String();
 
-`static char _arguments[256];`
-`static String _args = String();`
-`static String _s = String();`
-
-`void setupCli() {`
-	`_args.reserve(256);`
-	`_s.reserve(256);`
-`}`
+void setupCli() {
+	_args.reserve(256);
+	_s.reserve(256);
+}
+````
 
 
 Now you can use the String objects _args and _s in regular way. But do not operate them under resizing conditions!
